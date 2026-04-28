@@ -2,6 +2,8 @@ import torch
 import torch.nn as nn
 import numpy as np
 
+from .exotic import EXOTIC_REGULARIZERS
+
 def regularizer_Act(acts, alpha = 2):
     res = 0
     for i in range(len(acts)):
@@ -76,6 +78,7 @@ class MODEL(nn.Module):
     def __init__(self,
                  encode_num = 4, decode_num = 4, hidden_num = 64, bias = True, nonlinear = True, hidden_layer = 3, use_tanh = False, use_sigmoid = False, # network-specific parameters
                  L1 = -1, L2 = -1, L12 = -1, WeightedAct = -1, Act = -1, alpha = 2, dropout = -1, noise_coef = -1, noise_expt = 1, # noise/regularisers
+                 exotic_name = None, exotic_coef = 0.0, # exotic regulariser dispatch
                  **kwargs):
 
         super(MODEL, self).__init__()
@@ -86,6 +89,8 @@ class MODEL(nn.Module):
         self.Act = Act
         self.WeightedAct = WeightedAct
         self.alpha = alpha
+        self.exotic_name = exotic_name
+        self.exotic_coef = exotic_coef
 
         layers = []
         layers.append(nn.Linear(encode_num, hidden_num, bias = bias))
@@ -160,6 +165,9 @@ class MODEL(nn.Module):
                 loss_regu_L12 = regularizer_L12(self.layer)
                 LOSS[6] += loss_regu_L12.item() / len(train_dataloader)
                 loss += loss_regu_L12 * self.L12
+
+            if self.exotic_name and self.exotic_coef > 0:
+                loss += self.exotic_coef * EXOTIC_REGULARIZERS[self.exotic_name](self.layer, acts)
 
             loss.backward()
             optimizer.step()

@@ -1,0 +1,10 @@
+setting,L0,L1,L2,L3
+Noise0,4,1,1,1
+Noise1,4,1,1,1
+Noise2,4,4,1,1
+L2,4,1,1,1
+L1,1,1,1,3
+Act,4,4,4,1
+WeightedAct,4,1,4,1
+WeightedActSigmoid,3,1,1,1
+WeightedActTanh,1,1,1,1

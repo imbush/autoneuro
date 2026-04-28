@@ -1,0 +1,13 @@
+setting,L0,L1,L2,L3
+ActAlpha10,4,1,1,1
+ActAlpha16,4,1,1,1
+PathHoyer_1e-2,4,3,3,3
+PathHoyer_1e-3,4,5,4,3
+NThroughputL1_1e-5,1,1,4,3
+PathHoyerLW_1e-2,1,1,1,3
+ActA6+PathHoyer1e-2,4,3,3,3
+ActA6+PathHoyer1e-3,4,4,4,1
+ActA6+NTput,4,4,4,3
+ActA6+NTputL1,4,1,4,3
+ActAlpha6,4,1,1,1
+PathHoyer,4,3,3,3

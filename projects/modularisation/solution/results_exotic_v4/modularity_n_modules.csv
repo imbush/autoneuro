@@ -1,0 +1,13 @@
+setting,L0,L1,L2,L3
+ActAlpha2,1,1,4,1
+ActAlpha4,4,4,1,1
+ActAlpha6,4,1,1,1
+ActAlpha8,4,1,1,1
+NeuronThroughput,4,1,6,3
+PathHoyer,4,3,4,3
+NTput+ActA4,1,1,4,3
+PathHoyer+ActA2,3,1,4,3
+CosRep+ActA4,4,1,1,1
+PathHoyerLayerwise,1,1,1,3
+NThroughputL1,1,1,1,3
+LogThroughput,1,1,1,2

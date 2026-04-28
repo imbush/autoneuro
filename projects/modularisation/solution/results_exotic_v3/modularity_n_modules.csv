@@ -1,0 +1,14 @@
+setting,L0,L1,L2,L3
+PathL1,1,1,4,1
+CosRepulse,1,1,1,1
+JacFrobNorm,4,1,1,1
+HoyerBoundedSoft,1,1,1,1
+NormEntropyAnchSoft,1,1,1,1
+ActDecorrCovSoft,1,1,1,1
+CommutatorSoft,4,1,1,1
+PathL2,4,1,1,3
+PathHoyer,4,4,3,3
+PathEntropy,4,3,3,3
+NeuronThroughput,4,4,4,3
+RowDispCV,1,1,1,3
+ActAlpha4,4,4,4,1

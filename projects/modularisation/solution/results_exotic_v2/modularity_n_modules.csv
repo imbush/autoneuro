@@ -1,0 +1,11 @@
+setting,L0,L1,L2,L3
+HoyerBounded,1,1,1,1
+NormEntropyAnchored,1,1,1,1
+JacFrobNorm,4,1,1,1
+ActDecorrCov,1,1,1,1
+EffRankTarget,4,1,1,1
+BlockStripe,4,4,6,1
+SpectralGap,4,4,4,2
+PathL1,4,4,4,3
+RowDispersion,1,1,1,1
+Commutator,1,1,1,1
